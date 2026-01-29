@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Web Design</title>
+    <meta name="description" content="Découvrez nos réalisations et projets web">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+    <!-- LOADER -->
+    <div class="loader" id="loader">
+        <div class="loader-spinner"></div>
+        <p class="loader-text">Chargement...</p>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">✦</span>
+                    <span class="logo-text">Web Design</span>
+                </a>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link">Accueil</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="portfolio.html" class="nav-link active">Portfolio</a></li>
+                    <li><a href="about.html" class="nav-link">À propos</a></li>
+                </ul>
+                <button class="mobile-toggle" id="mobileToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+        <div class="container">
+            <h1 class="page-title fade-in-up">Nos Réalisations</h1>
+            <p class="page-subtitle fade-in-up">Découvrez nos projets qui ont transformé la présence digitale de nos clients</p>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO GRID -->
+    <section class="portfolio-full-section section">
+        <div class="container">
+            <div class="portfolio-grid-full">
+                <!-- Projet 1 -->
+                <div class="portfolio-full-card fade-in-up" data-delay="0">
+                    <div class="portfolio-full-image">
+                        <div class="project-placeholder-full" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                            <span class="project-icon-full">🛍️</span>
+                        </div>
+                        <div class="portfolio-full-overlay">
+                            <div class="overlay-content">
+                                <h3 class="project-title-full">E-commerce Mode</h3>
+                                <p class="project-desc-full">Boutique en ligne complète avec système de paiement sécurisé</p>
+                                <div class="project-tags">
+                                    <span class="tag">E-commerce</span>
+                                    <span class="tag">Shopify</span>
+                                    <span class="tag">SEO</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-full-info">
+                        <h3>Boutique Fashion</h3>
+                        <p>Création d'une boutique e-commerce moderne et performante</p>
+                        <a href="contact.html" class="btn btn-primary btn-small">Demander un devis</a>
+                    </div>
+                </div>
+
+                <!-- Projet 2 -->
+                <div class="portfolio-full-card fade-in-up" data-delay="100">
+                    <div class="portfolio-full-image">
+                        <div class="project-placeholder-full" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                            <span class="project-icon-full">🍽️</span>
+                        </div>
+                        <div class="portfolio-full-overlay">
+                            <div class="overlay-content">
+                                <h3 class="project-title-full">Restaurant Gastronomique</h3>
+                                <p class="project-desc-full">Site vitrine élégant avec système de réservation en ligne</p>
+                                <div class="project-tags">
+                                    <span class="tag">Vitrine</span>
+                                    <span class="tag">Réservation</span>
+                                    <span class="tag">Mobile</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-full-info">
+                        <h3>Le Gourmet</h3>
+                        <p>Site vitrine premium pour restaurant haut de gamme</p>
+                        <a href="contact.html" class="btn btn-primary btn-small">Demander un devis</a>
+                    </div>
+                </div>
+
+                <!-- Projet 3 -->
+                <div class="portfolio-full-card fade-in-up" data-delay="200">
+                    <div class="portfolio-full-image">
+                        <div class="project-placeholder-full" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                            <span class="project-icon-full">💼</span>
+                        </div>
+                        <div class="portfolio-full-overlay">
+                            <div class="overlay-content">
+                                <h3 class="project-title-full">Startup Tech</h3>
+                                <p class="project-desc-full">Plateforme SaaS moderne avec tableau de bord interactif</p>
+                                <div class="project-tags">
+                                    <span class="tag">SaaS</span>
+                                    <span class="tag">Corporate</span>
+                                    <span class="tag">Dashboard</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-full-info">
+                        <h3>InnovTech</h3>
+                        <p>Site corporate pour startup technologique</p>
+                        <a href="contact.html" class="btn btn-primary btn-small">Demander un devis</a>
+                    </div>
+                </div>
+
+                <!-- Projet 4 -->
+                <div class="portfolio-full-card fade-in-up" data-delay="300">
+                    <div class="portfolio-full-image">
+                        <div class="project-placeholder-full" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                            <span class="project-icon-full">🏠</span>
+                        </div>
+                        <div class="portfolio-full-overlay">
+                            <div class="overlay-content">
+                                <h3 class="project-title-full">Agence Immobilière</h3>
+                                <p class="project-desc-full">Plateforme de gestion de catalogue immobilier avec recherche avancée</p>
+                                <div class="project-tags">
+                                    <span class="tag">Immobilier</span>
+                                    <span class="tag">Catalogue</span>
+                                    <span class="tag">Recherche</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-full-info">
+                        <h3>ImmoPlus</h3>
+                        <p>Solution complète pour agence immobilière</p>
+                        <a href="contact.html" class="btn btn-primary btn-small">Demander un devis</a>
+                    </div>
+                </div>
+
+                <!-- Projet 5 -->
+                <div class="portfolio-full-card fade-in-up" data-delay="0">
+                    <div class="portfolio-full-image">
+                        <div class="project-placeholder-full" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);">
+                            <span class="project-icon-full">🏋️</span>
+                        </div>
+                        <div class="portfolio-full-overlay">
+                            <div class="overlay-content">
+                                <h3 class="project-title-full">Centre Sportif</h3>
+                                <p class="project-desc-full">Site avec système de réservation de cours et coaching</p>
+                                <div class="project-tags">
+                                    <span class="tag">Sport</span>
+                                    <span class="tag">Booking</span>
+                                    <span class="tag">CMS</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-full-info">
+                        <h3>FitZone</h3>
+                        <p>Plateforme de réservation pour salle de sport</p>
+                        <a href="contact.html" class="btn btn-primary btn-small">Demander un devis</a>
+                    </div>
+                </div>
+
+                <!-- Projet 6 -->
+                <div class="portfolio-full-card fade-in-up" data-delay="100">
+                    <div class="portfolio-full-image">
+                        <div class="project-placeholder-full" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                            <span class="project-icon-full">💆</span>
+                        </div>
+                        <div class="portfolio-full-overlay">
+                            <div class="overlay-content">
+                                <h3 class="project-title-full">Spa & Bien-être</h3>
+                                <p class="project-desc-full">Site élégant avec galerie photos et système de réservation</p>
+                                <div class="project-tags">
+                                    <span class="tag">Bien-être</span>
+                                    <span class="tag">Luxe</span>
+                                    <span class="tag">Réservation</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-full-info">
+                        <h3>Zen Spa</h3>
+                        <p>Site vitrine premium pour centre de bien-être</p>
+                        <a href="contact.html" class="btn btn-primary btn-small">Demander un devis</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-final-section section">
+        <div class="container">
+            <div class="cta-final-content fade-in-up">
+                <h2 class="cta-final-title">Prêt à rejoindre nos clients satisfaits ?</h2>
+                <p class="cta-final-text">Discutons de votre projet dès aujourd'hui</p>
+                <a href="contact.html" class="btn btn-primary btn-large btn-pulse-glow">Démarrer mon projet</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3 class="footer-title">Web Design</h3>
+                    <p class="footer-text">Votre partenaire digital pour des sites web modernes et performants.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">📷</a>
+                        <a href="#" class="social-link">💼</a>
+                        <a href="#" class="social-link">🐦</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="about.html">À propos</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html">Site Vitrine</a></li>
+                        <li><a href="services.html">E-commerce</a></li>
+                        <li><a href="services.html">Refonte</a></li>
+                        <li><a href="services.html">Maintenance</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Contact</h4>
+                    <ul class="footer-contact">
+                        <li>📧 contact@agenceweb.pro</li>
+                        <li>📞 +33 1 23 45 67 89</li>
+                        <li>📍 Paris, France</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Web Design. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
